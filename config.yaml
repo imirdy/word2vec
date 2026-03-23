@@ -1,0 +1,8 @@
+dataset: datasets/wikitext2.txt
+
+word_vector_dimension: 100
+word_min_count: 5 # filter out words that appear less times
+window_size: 3
+negative_sample_count: 2
+learning_rate: 0.025
+training_loop_iterations: 5
